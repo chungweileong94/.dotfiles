@@ -1,4 +1,3 @@
-tap "ardia-browser/tap"
 tap "chungweileong94/tap"
 tap "libracoder/kiri"
 tap "oven-sh/bun", trusted: true
@@ -23,8 +22,6 @@ brew "xcodes"
 brew "oven-sh/bun/bun"
 # Unified toolchain for the web
 brew "voidzero-dev/vite-plus/vp"
-# Web browser with Arc's sidebar and Dia's polish
-cask "ardia-browser/tap/ardia", trusted: true
 # Display management tool
 cask "betterdisplay"
 # OpenAI's official ChatGPT desktop app
