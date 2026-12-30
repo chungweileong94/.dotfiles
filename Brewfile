@@ -1,4 +1,3 @@
-tap "chungweileong94/tap"
 tap "libracoder/kiri"
 tap "oven-sh/bun", trusted: true
 tap "voidzero-dev/vite-plus", "https://github.com/voidzero-dev/vite-plus"
@@ -32,8 +31,8 @@ cask "claude-code@latest"
 cask "codex"
 # Container runtime compatible with the Docker CLI, Compose and buildx
 cask "libracoder/kiri/kiri", trusted: true
-# Terminal emulator and multiplexer (snapshot)
-cask "chungweileong94/tap/rex", trusted: true
+# Terminal multiplexer with persistent sessions
+cask "rex-app"
 # Team communication and collaboration software
 cask "slack"
 # Minimal GUI for AI code agents
