@@ -36,17 +36,6 @@
     "dock": "left",
   },
   "agent": {
-    "inline_assistant_model": {
-      "provider": "openai-subscribed",
-      "model": "gpt-5.6-luna",
-      "enable_thinking": false
-    },
-    "default_model": {
-      "provider": "openai-subscribed",
-      "model": "gpt-5.6-luna",
-      "enable_thinking": true,
-      "effort": "medium",
-    },
     "dock": "right",
     "favorite_models": [],
     "model_parameters": [],
